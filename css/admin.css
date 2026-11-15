@@ -1,0 +1,21 @@
+.adminpage .wrap{max-width:980px;margin:0 auto;padding:30px 4vw 80px}
+.grow{flex:1}.logo small{font:600 11px Inter;letter-spacing:2px;color:var(--mut);text-transform:uppercase;margin-left:8px}
+.panel{background:#ffffff0a;border:1px solid #ffffff18;border-radius:20px;padding:28px;max-width:440px;margin:40px auto;backdrop-filter:blur(12px)}
+.panel h2{font:400 34px 'Bebas Neue';letter-spacing:1px;margin-bottom:6px}
+.panel label,.row-edit label{display:block;color:var(--mut);font-size:12px;font-weight:600;margin-top:14px}
+.panel input,.row-edit input,.row-edit select{display:block;width:100%;margin-top:6px;background:#ffffff0d;border:1px solid #ffffff1f;color:#fff;padding:10px 13px;border-radius:12px;font:500 14px Inter;outline:none}
+.panel input:focus,.row-edit input:focus{border-color:var(--a)}.panel .btn{margin-top:18px}.err{color:#ff8a8a;font-size:13px;margin-top:10px}
+#tabs{max-width:460px;margin:0 0 22px}#tabs b{background:var(--a);border-radius:99px;padding:1px 8px;font-size:11px;margin-left:6px}
+.req{display:grid;grid-template-columns:130px 1fr;gap:20px;background:#ffffff08;border:1px solid #ffffff14;border-radius:18px;padding:18px;margin-bottom:16px;animation:fade .4s both}
+.req .pc{aspect-ratio:2/3;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,#2a1a3a,#12121c);display:grid;place-items:center;color:var(--mut);font-size:12px;text-align:center;padding:8px}
+.req .pc img{width:100%;height:100%;object-fit:cover}
+.req h3{font:400 28px 'Bebas Neue';letter-spacing:.5px}.req .meta{color:var(--mut);font-size:12px;margin:2px 0 8px}
+.req .sum{color:#cfcfe0;font-size:13px;line-height:1.5;margin-bottom:6px}
+.row-edit{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.row-edit .full{grid-column:1/-1}
+.acts{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.btn.ok{background:linear-gradient(135deg,#10b981,#059669)}.btn.no{background:#ef444433;color:#ff9a9a}
+.tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:99px;background:#ffffff14;margin-right:6px;text-transform:uppercase;letter-spacing:.5px}
+.empty{color:var(--mut);text-align:center;padding:60px 0}
+@media(max-width:640px){.req{grid-template-columns:1fr}.req .pc{max-width:120px}.row-edit{grid-template-columns:1fr}}
+.seg{display:flex;gap:6px;background:var(--card,#14141c);border:1px solid rgba(255,255,255,.08);border-radius:99px;padding:5px}
+.seg button{flex:1;border:0;background:transparent;color:#aaa;font:600 13px Inter,sans-serif;padding:9px 14px;border-radius:99px;cursor:pointer;transition:.2s}
+.seg button:hover{color:#fff}.seg button.on{background:linear-gradient(135deg,#ff3d71,#c026d3);color:#fff}

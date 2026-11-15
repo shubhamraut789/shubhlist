@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>ShubhList — Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/admin.css">
+</head><body class="adminpage">
+<canvas id="bg"></canvas><div class="grain"></div>
+<header class="nav solid"><a class="logo" href="index.html">Shubh<span>List</span> <small>Admin</small></a><span class="grow"></span><button class="btn sm" id="logout" hidden>Log out</button></header>
+<main class="wrap">
+  <section id="login" class="panel" hidden>
+    <h2>Owner login</h2><p class="mut">Only the owner email set in the database can approve items.</p>
+    <label>Email<input id="email" type="email" autocomplete="username"></label>
+    <label>Password<input id="pw" type="password" autocomplete="current-password"></label>
+    <button class="btn main" id="doLogin">Log in</button><p class="err" id="lerr"></p>
+  </section>
+  <section id="nocfg" class="panel" hidden><h2>Not configured yet</h2><p>Add your Supabase URL and anon key to <code>js/config.js</code> (see HOSTING.md), then reload.</p></section>
+  <section id="dash" hidden>
+    <div class="seg" id="tabs"><button data-s="pending" class="on">Pending <b id="cPending">0</b></button><button data-s="approved">Approved</button><button data-s="rejected">Rejected</button></div>
+    <div id="list"></div>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+<script src="js/config.js"></script><script src="js/sources.js"></script><script src="js/cloud.js"></script><script src="js/admin.js"></script>
+</body></html>

@@ -1,0 +1,24 @@
+# Weekly: re-check every title for better streaming platforms, new posters, new approved items.
+name: Refresh data
+on:
+  schedule: [{ cron: "30 3 * * 1" }]   # Mondays 09:00 IST
+  workflow_dispatch: {}                # or press "Run workflow" any time
+permissions:
+  contents: write
+jobs:
+  bake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: pip install certifi
+      - run: python scripts/bake.py
+      - name: Commit if changed
+        run: |
+          git config user.name "shubhlist-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add js/enriched.js
+          git diff --cached --quiet || (git commit -m "Refresh platforms & posters" && git push)

@@ -1,0 +1,26 @@
+# dependencies / tests
+node_modules/
+test/
+package.json
+package-lock.json
+
+# secrets - never commit
+.env
+.env.*
+*.pem
+*.key
+secrets*
+
+# private docs (not published)
+HOSTING.md
+
+# python / OS / editor junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.zip
+enriched_mock.js
