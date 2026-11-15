@@ -6,9 +6,7 @@
 
 *Every title comes with a poster, a short summary and one best place to watch or listen. Friends can suggest more, and nothing goes live until Shubham approves it.*
 
-[** Open the live site**](https://YOUR-USERNAME.github.io/shubhlist/)
-
-![HTML](https://img.shields.io/badge/HTML-CSS-JS-ff3d71?style=flat-square) ![No build](https://img.shields.io/badge/build-none-22c55e?style=flat-square) ![Hosting](https://img.shields.io/badge/hosting-GitHub%20Pages-c026d3?style=flat-square) ![Cost](https://img.shields.io/badge/cost-%240-3b82f6?style=flat-square)
+[** Open the live site**](https://shubhamraut789.github.io/shubhlist/)
 
 </div>
 
