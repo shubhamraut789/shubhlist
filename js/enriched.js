@@ -81,6 +81,11 @@ window.ENRICH = {
     "t": "sub"
    },
    {
+    "n": "Sony Liv",
+    "u": "https://www.sonyliv.com/movies/parasite-1000230983",
+    "t": "sub"
+   },
+   {
     "n": "VI movies and tv",
     "u": "https://moviesandtv.myvi.in/movie/parasite-hindi",
     "t": "sub"
@@ -93,6 +98,16 @@ window.ENRICH = {
   "year": 2010,
   "poster": "https://images.justwatch.com/poster/66901085/s592/shutter-island.jpg",
   "platforms": [
+   {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3b128d4b-47d4-4583-8f31-b239de5c194f",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3b128d4b-47d4-4583-8f31-b239de5c194f",
+    "t": "sub"
+   },
    {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/shutter-island/1971001342",
@@ -114,8 +129,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/movies/shutter-island/1971001342"
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3b128d4b-47d4-4583-8f31-b239de5c194f"
  },
  "interstellar": {
   "year": 2014,
@@ -488,6 +503,16 @@ window.ENRICH = {
    {
     "n": "Netflix",
     "u": "https://www.netflix.com/title/17405997",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4",
     "t": "sub"
    },
    {
@@ -951,6 +976,16 @@ window.ENRICH = {
     "t": "sub"
    },
    {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9a27c4f5-6fe1-4033-bef2-72df02438012",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9a27c4f5-6fe1-4033-bef2-72df02438012",
+    "t": "sub"
+   },
+   {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/how-to-lose-a-guy-in-10-days/1271672480",
     "t": "sub"
@@ -1013,6 +1048,21 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/148245251/s592/13-hours-the-secret-soldiers-of-benghazi.jpg",
   "platforms": [
    {
+    "n": "Netflix",
+    "u": "https://www.netflix.com/title/80067930",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84b4dcb1-8b5c-45a6-a3c9-6828b2d86919",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84b4dcb1-8b5c-45a6-a3c9-6828b2d86919",
+    "t": "sub"
+   },
+   {
     "n": "Amazon Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84b4dcb1-8b5c-45a6-a3c9-6828b2d86919",
     "t": "rent"
@@ -1023,8 +1073,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "Rent/Buy on Amazon Video",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84b4dcb1-8b5c-45a6-a3c9-6828b2d86919"
+  "platform": "Netflix",
+  "watch": "https://www.netflix.com/title/80067930"
  },
  "extraction": {
   "year": 2020,
@@ -1137,6 +1187,16 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/301999989/s592/pulp-fiction.jpg",
   "platforms": [
    {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.83b01a0c-8705-4747-9d71-8a8d633366a3",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.83b01a0c-8705-4747-9d71-8a8d633366a3",
+    "t": "sub"
+   },
+   {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/pulp-fiction/1271672491",
     "t": "sub"
@@ -1152,13 +1212,23 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/movies/pulp-fiction/1271672491"
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.83b01a0c-8705-4747-9d71-8a8d633366a3"
  },
  "forrest-gump": {
   "year": 1994,
   "poster": "https://images.justwatch.com/poster/109577912/s592/forrest-gump.jpg",
   "platforms": [
+   {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
+    "t": "sub"
+   },
    {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/forrest-gump/1271416362",
@@ -1166,7 +1236,7 @@ window.ENRICH = {
    },
    {
     "n": "Amazon Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a75bbfef-d811-4fcc-9b4c-192e2fc43b28",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7",
     "t": "rent"
    },
    {
@@ -1175,8 +1245,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/movies/forrest-gump/1271416362"
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2325459a-971a-43d5-b23f-bfca02ab8cb7"
  },
  "goodfellas": {
   "year": 1990,
@@ -1806,6 +1876,16 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/195305370/s592/spartacus.jpg",
   "platforms": [
    {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
+    "t": "sub"
+   },
+   {
     "n": "Lionsgate Play Amazon Channel",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfbcedec-faee-430e-9325-151f3cdb29ca",
     "t": "sub"
@@ -1821,8 +1901,8 @@ window.ENRICH = {
     "t": "sub"
    }
   ],
-  "platform": "Lionsgate Play Amazon Channel",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bfbcedec-faee-430e-9325-151f3cdb29ca",
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
   "overview": "Betrayed by his country. Beaten into slavery. Reborn as a warrior. Spartacus is a graphic and visceral account of Rome's most famous gladiator. When he is separated from the love of his life, Spartacus is forced into the gruesome and bloodthirsty arena, where a grisly death is primetime entertainment. Spartacus must fight for survival, befriend his enemies and play politics in this new world of corruption, violence, sex and fame. He will be seduced by power and tormented by vengeance. But his passion will give him the strength to prevail over every obstacle, in this modern and uninhibited tale of death, honour and endurance."
  },
  "black-sails": {
@@ -1830,12 +1910,22 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/176075761/s592/black-sails.jpg",
   "platforms": [
    {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02a9f77c-be7c-e212-1dd8-7c2285d664f1",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02a9f77c-be7c-e212-1dd8-7c2285d664f1",
+    "t": "sub"
+   },
+   {
     "n": "Movie Sphere+",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02a9f77c-be7c-e212-1dd8-7c2285d664f1",
     "t": "sub"
    }
   ],
-  "platform": "Movie Sphere+",
+  "platform": "Amazon Prime Video",
   "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02a9f77c-be7c-e212-1dd8-7c2285d664f1",
   "overview": "1715. The Golden Age of Piracy. New Providence Island is a lawless territory, controlled by history's most notorious pirate captains. The most feared is Captain Flint.As the British Navy returns to redeem their land and exterminate Flint and his crew, another side of him emerges. Captain Flint aligns himself with Eleanor Guthrie, daughter of the local kingpin, to hunt the ultimate prize and ensure their survival.Many opponents stand in their way: rival captains, jealous of Flint's power; Eleanor's ambitious and intrusive father; and a young sailor recently recruited onto Flint's crew, John Silver, who constantly undermines his captain's agenda."
  },
@@ -2180,10 +2270,10 @@ window.ENRICH = {
   "artist": "Satinder Sartaaj"
  },
  "dil-ka-aalam-kho-baithe-hain": {
-  "ytId": "e7tadqOff2Y",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/84/d5/de84d517-ca82-fcc6-528e-2397c866d31c/mzaf_15371366101597876011.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/d1/2e/81d12e71-c993-272a-d559-5a1411f8d8ed/23UM1IM11036.rgb.jpg/400x400bb.jpg",
-  "artist": "Anuv Jain"
+  "artist": "Anuv Jain",
+  "ytId": "42pnRh-ZIrQ"
  },
  "ishq-ka-ve-chadeya": {
   "ytId": "j18MRhEfmPk",
@@ -2198,13 +2288,13 @@ window.ENRICH = {
   "artist": "AP Dhillon & Shinda Kahlon"
  },
  "afsos": {
-  "ytId": "2FhgKp_lfJQ",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/4f/7f/e84f7f1b-ef80-f7d3-1991-edd018c088d1/mzaf_9818862227157686558.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/a8/87/90a88741-3e5c-4dd9-3d90-01cd3e602418/25UMGIM06397.rgb.jpg/400x400bb.jpg",
-  "artist": "Anuv Jain & AP Dhillon"
+  "artist": "Anuv Jain & AP Dhillon",
+  "ytId": "2FhgKp_lfJQ"
  },
  "tere-jel": {
-  "ytId": "2AJrQUkJQAw",
+  "ytId": "LaRB3zWFtBE",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/cf/aa/5ecfaa1a-4c01-518d-8e58-75859d8064f1/mzaf_14546836173082369199.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/a3/24/60a324ec-f9b9-1ac3-6f7b-cd9825934ec3/195542662271.jpg/400x400bb.jpg",
   "artist": "Talwiinder & 30KEY!"
@@ -2216,16 +2306,16 @@ window.ENRICH = {
   "artist": "Talwiinder & Vision"
  },
  "kalyani": {
-  "ytId": "CqDByohxbtA",
+  "ytId": "giA1Y3VB3CM",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/83/71/61837120-a931-4266-5811-96c8d4a9448f/mzaf_1035557517818159683.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/44/28/fd4428aa-47fa-1dc1-83d6-f416731bc327/25UM1IM78684.rgb.jpg/400x400bb.jpg",
   "artist": "ARJN, KDS, FIFTY4 & RONN"
  },
  "banjaare": {
-  "ytId": "oafxkMv4xnc",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/400x400bb.jpg",
-  "artist": "Banjaare"
+  "artist": "Banjaare",
+  "ytId": "oafxkMv4xnc"
  },
  "merxi-5-7": {
   "ytId": "x9RC77Oc-0Q"
@@ -2234,10 +2324,10 @@ window.ENRICH = {
   "ytId": "XTp5jaRU3Ws"
  },
  "kaamlee": {
-  "ytId": "9hMC7NA0yMw",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/bd/52/9dbd528d-183d-1b35-1530-1b4f2fd4e360/mzaf_585820791100605787.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/40/9a/40409a87-84b9-a6fa-f2bf-e96428b47b9f/859773195877_cover.jpg/400x400bb.jpg",
-  "artist": "Sarrb & Starboy X"
+  "artist": "Sarrb & Starboy X",
+  "ytId": "9hMC7NA0yMw"
  },
  "pal-pal": {
   "ytId": "AbkEmIgJMcU",
@@ -2246,16 +2336,16 @@ window.ENRICH = {
   "artist": "AFUSIC, Talwiinder & AliSoomroMusic"
  },
  "misunderstood": {
-  "ytId": "ORYlqiTej5w",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/a9/6c/62a96c54-0aa4-ee2a-5bd3-c4a7dc6347a1/mzaf_600094024463258438.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/75/9f/5e759fb9-2372-f958-2a8a-2b0ed94782a4/820200298508.jpg/400x400bb.jpg",
-  "artist": "Tegi Pannu & SOE"
+  "artist": "Tegi Pannu & SOE",
+  "ytId": "ORYlqiTej5w"
  },
  "nadanniyan": {
-  "ytId": "HeBJMzrM7hU",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/9d/31/6b9d3150-543e-1c60-3cc0-11fdda956a4c/mzaf_13605638420149930607.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/29/f1/b829f155-0534-0808-8a6d-f168f9df3d4a/24UMGIM56452.rgb.jpg/400x400bb.jpg",
-  "artist": "Akshath"
+  "artist": "Akshath",
+  "ytId": "HeBJMzrM7hU"
  },
  "kashish": {
   "ytId": "pjPXmdTvYUM",
