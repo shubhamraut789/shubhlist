@@ -214,7 +214,15 @@ window.ENRICH = {
  "black-swan": {
   "year": 2010,
   "poster": "https://images.justwatch.com/poster/306878259/s592/black-swan.jpg",
-  "watch": "https://www.justwatch.com/in/movie/black-swan"
+  "platforms": [
+   {
+    "n": "Plex",
+    "u": "https://watch.plex.tv/movie/black-swan-2010?catalog=1&utm_content=5d77687d33f255001e857fdb&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1",
+    "t": "free"
+   }
+  ],
+  "platform": "Free on Plex",
+  "watch": "https://watch.plex.tv/movie/black-swan-2010?catalog=1&utm_content=5d77687d33f255001e857fdb&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1"
  },
  "inception": {
   "year": 2010,
@@ -407,7 +415,12 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/129665685/s592/21-jump-street.jpg",
   "platforms": [
    {
-    "n": "MGM Plus Amazon Channel",
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f6d0-5299-1692-34c3-05e1bd22287e",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f6d0-5299-1692-34c3-05e1bd22287e",
     "t": "sub"
    },
@@ -427,7 +440,7 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "MGM Plus Amazon Channel",
+  "platform": "Amazon Prime Video",
   "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f6d0-5299-1692-34c3-05e1bd22287e"
  },
  "pride-prejudice": {
@@ -713,12 +726,7 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/250757744/s592/when-harry-met-sally.jpg",
   "platforms": [
    {
-    "n": "Amazon Prime Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed63c965-c434-44ac-8e84-c9827c58aead",
-    "t": "sub"
-   },
-   {
-    "n": "Amazon Prime Video with Ads",
+    "n": "MGM Plus Amazon Channel",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed63c965-c434-44ac-8e84-c9827c58aead",
     "t": "sub"
    },
@@ -733,7 +741,7 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "Amazon Prime Video",
+  "platform": "MGM Plus Amazon Channel",
   "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed63c965-c434-44ac-8e84-c9827c58aead"
  },
  "jerry-maguire": {
@@ -915,6 +923,11 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/323374335/s592/the-holiday.jpg",
   "platforms": [
    {
+    "n": "Netflix",
+    "u": "https://www.netflix.com/title/70045854",
+    "t": "sub"
+   },
+   {
     "n": "Amazon Prime Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f772-e3d7-5f3f-a440-71a33b7a05f7",
     "t": "sub"
@@ -935,8 +948,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "Amazon Prime Video",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f772-e3d7-5f3f-a440-71a33b7a05f7"
+  "platform": "Netflix",
+  "watch": "https://www.netflix.com/title/70045854"
  },
  "serendipity": {
   "year": 2001,
@@ -1126,7 +1139,12 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/304799139/s592/12-angry-men.jpg",
   "platforms": [
    {
-    "n": "MGM Plus Amazon Channel",
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8b6b788-95ee-1a10-9b93-672cd7835109",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8b6b788-95ee-1a10-9b93-672cd7835109",
     "t": "sub"
    },
@@ -1136,7 +1154,7 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "MGM Plus Amazon Channel",
+  "platform": "Amazon Prime Video",
   "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c8b6b788-95ee-1a10-9b93-672cd7835109"
  },
  "schindler-s-list": {
@@ -1807,11 +1825,6 @@ window.ENRICH = {
     "n": "Amazon Prime Video with Ads",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.df50e4a1-2a2f-4886-953e-e9793658df1d",
     "t": "sub"
-   },
-   {
-    "n": "JioHotstar",
-    "u": "https://www.hotstar.com/in/1700032028",
-    "t": "free"
    }
   ],
   "platform": "Netflix",
@@ -1901,22 +1914,22 @@ window.ENRICH = {
   "platforms": [
    {
     "n": "Amazon Prime Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eae9a12-4ab4-e999-579e-cb5867adc7d8",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a68fdb-7b39-4f9a-b1fd-5dc57d6ab05b",
     "t": "sub"
    },
    {
     "n": "Amazon Prime Video with Ads",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eae9a12-4ab4-e999-579e-cb5867adc7d8",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a68fdb-7b39-4f9a-b1fd-5dc57d6ab05b",
     "t": "sub"
    },
    {
     "n": "Movie Sphere+",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02a9f77c-be7c-e212-1dd8-7c2285d664f1",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a68fdb-7b39-4f9a-b1fd-5dc57d6ab05b",
     "t": "sub"
    }
   ],
   "platform": "Amazon Prime Video",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eae9a12-4ab4-e999-579e-cb5867adc7d8",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a68fdb-7b39-4f9a-b1fd-5dc57d6ab05b",
   "overview": "1715. The Golden Age of Piracy. New Providence Island is a lawless territory, controlled by history's most notorious pirate captains. The most feared is Captain Flint.As the British Navy returns to redeem their land and exterminate Flint and his crew, another side of him emerges. Captain Flint aligns himself with Eleanor Guthrie, daughter of the local kingpin, to hunt the ultimate prize and ensure their survival.Many opponents stand in their way: rival captains, jealous of Flint's power; Eleanor's ambitious and intrusive father; and a young sailor recently recruited onto Flint's crew, John Silver, who constantly undermines his captain's agenda."
  },
  "mr-inbetween": {
@@ -2254,103 +2267,103 @@ window.ENRICH = {
   "overview": "Inspired by actual events, when high school football hero, decorated policeman's son and convicted drug dealer Jimmy Keene is sentenced to 10 years in a minimum security prison, he is given the choice of a lifetime — enter a maximum-security prison for the criminally insane and befriend suspected serial killer Larry Hall, or stay where he is and serve his full sentence with no possibility of parole. Keene quickly realizes his only way out is to elicit a confession and find out where the bodies of several young girls are buried before Hall's appeal goes through. But is this suspected killer telling the truth? Or is it just another tale from a serial liar? "
  },
  "udariyaan": {
+  "ytId": "9udS0mpi1L4",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b8/a5/52b8a52d-2042-5bd7-2a27-766ab2fad372/mzaf_17538924894332378747.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/9d/6e/ea9d6e68-e4c0-bd25-b9a1-d75e370eda0a/SOS_FullAlbum_Inlay_2.jpg/400x400bb.jpg",
-  "artist": "Satinder Sartaaj",
-  "ytId": "9udS0mpi1L4"
+  "artist": "Satinder Sartaaj"
  },
  "dil-ka-aalam-kho-baithe-hain": {
-  "ytId": "42pnRh-ZIrQ",
+  "ytId": "e7tadqOff2Y",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/84/d5/de84d517-ca82-fcc6-528e-2397c866d31c/mzaf_15371366101597876011.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/d1/2e/81d12e71-c993-272a-d559-5a1411f8d8ed/23UM1IM11036.rgb.jpg/400x400bb.jpg",
   "artist": "Anuv Jain"
  },
  "ishq-ka-ve-chadeya": {
+  "ytId": "j18MRhEfmPk",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/8a/04/668a0423-3b9e-10af-9118-af173fb5a127/mzaf_18037249437587947297.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/46/a9/dc46a9c9-794e-2d7a-1afb-97eb4ae0fff6/197188915704.jpg/400x400bb.jpg",
-  "artist": "Shubh",
-  "ytId": "fNoV67js4_8"
+  "artist": "Shubh"
  },
  "by-my-side": {
+  "ytId": "N8dexd1PqEw",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/1c/4e/7b1c4ee7-2a65-ea36-c6c0-6740d7f3e41d/mzaf_3096345548852007703.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/ca/22/a3ca22ca-d816-d408-a614-6db60cc25a79/25UM1IM18354.rgb.jpg/400x400bb.jpg",
-  "artist": "AP Dhillon & Shinda Kahlon",
-  "ytId": "N8dexd1PqEw"
+  "artist": "AP Dhillon & Shinda Kahlon"
  },
  "afsos": {
+  "ytId": "2FhgKp_lfJQ",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/4f/7f/e84f7f1b-ef80-f7d3-1991-edd018c088d1/mzaf_9818862227157686558.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/a8/87/90a88741-3e5c-4dd9-3d90-01cd3e602418/25UMGIM06397.rgb.jpg/400x400bb.jpg",
-  "artist": "Anuv Jain & AP Dhillon",
-  "ytId": "lBk4Bv47o8Q"
+  "artist": "Anuv Jain & AP Dhillon"
  },
  "tere-jel": {
+  "ytId": "u8spu4kpDe8",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/cf/aa/5ecfaa1a-4c01-518d-8e58-75859d8064f1/mzaf_14546836173082369199.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/a3/24/60a324ec-f9b9-1ac3-6f7b-cd9825934ec3/195542662271.jpg/400x400bb.jpg",
-  "artist": "Talwiinder & 30KEY!",
-  "ytId": "DN34asb07CQ"
+  "artist": "Talwiinder & 30KEY!"
  },
  "nasha": {
+  "ytId": "HQ9rgpqBLjw",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/77/21/a0772125-4704-0446-2764-f4e852578217/mzaf_1936613773270957090.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/88/7d/00887d06-08cb-917c-756b-369dd48b52e8/196777644223_cover.jpg/400x400bb.jpg",
-  "artist": "Talwiinder & Vision",
-  "ytId": "HQ9rgpqBLjw"
+  "artist": "Talwiinder & Vision"
  },
  "kalyani": {
+  "ytId": "giA1Y3VB3CM",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/83/71/61837120-a931-4266-5811-96c8d4a9448f/mzaf_1035557517818159683.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/44/28/fd4428aa-47fa-1dc1-83d6-f416731bc327/25UM1IM78684.rgb.jpg/400x400bb.jpg",
-  "artist": "ARJN, KDS, FIFTY4 & RONN",
-  "ytId": "CqDByohxbtA"
+  "artist": "ARJN, KDS, FIFTY4 & RONN"
  },
  "banjaare": {
+  "ytId": "oafxkMv4xnc",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/400x400bb.jpg",
-  "artist": "Banjaare",
-  "ytId": "weyTcdwQnt8"
+  "artist": "Banjaare"
  },
  "merxi-5-7": {
-  "ytId": "Q96WhEqX98w"
+  "ytId": "x9RC77Oc-0Q"
  },
  "mahol-wavy": {
   "ytId": "XTp5jaRU3Ws"
  },
  "kaamlee": {
+  "ytId": "9hMC7NA0yMw",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/bd/52/9dbd528d-183d-1b35-1530-1b4f2fd4e360/mzaf_585820791100605787.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/40/9a/40409a87-84b9-a6fa-f2bf-e96428b47b9f/859773195877_cover.jpg/400x400bb.jpg",
-  "artist": "Sarrb & Starboy X",
-  "ytId": "9hMC7NA0yMw"
+  "artist": "Sarrb & Starboy X"
  },
  "pal-pal": {
+  "ytId": "AbkEmIgJMcU",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/a3/ee/2fa3ee0a-f31c-9ea6-b01d-2dd91b96da26/mzaf_7182815672134163700.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/36/89/49368994-d2cd-ee03-9a0d-8822f90d9466/25UM2IM06507.rgb.jpg/400x400bb.jpg",
-  "artist": "Talwiinder",
-  "ytId": "AbkEmIgJMcU"
+  "artist": "Talwiinder"
  },
  "misunderstood": {
+  "ytId": "aQ-SKIBNlAg",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/a9/6c/62a96c54-0aa4-ee2a-5bd3-c4a7dc6347a1/mzaf_600094024463258438.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/75/9f/5e759fb9-2372-f958-2a8a-2b0ed94782a4/820200298508.jpg/400x400bb.jpg",
-  "artist": "Tegi Pannu & SOE",
-  "ytId": "ORYlqiTej5w"
+  "artist": "Tegi Pannu & SOE"
  },
  "nadanniyan": {
+  "ytId": "HeBJMzrM7hU",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/9d/31/6b9d3150-543e-1c60-3cc0-11fdda956a4c/mzaf_13605638420149930607.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/29/f1/b829f155-0534-0808-8a6d-f168f9df3d4a/24UMGIM56452.rgb.jpg/400x400bb.jpg",
-  "artist": "Akshath",
-  "ytId": "HeBJMzrM7hU"
+  "artist": "Akshath"
  },
  "kashish": {
+  "ytId": "1H8IW7Wt3g8",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/16/09/d316095c-7cbd-5ee0-24e8-eb61f2b903ea/mzaf_1816565587953167234.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/72/e9/7a72e980-dae9-6a47-a405-8dffa468c659/5063483885767.jpg/400x400bb.jpg",
-  "artist": "Ashish Bhatia, Omkar Singh & Kashish Ratnani",
-  "ytId": "pjPXmdTvYUM"
+  "artist": "Ashish Bhatia, Omkar Singh & Kashish Ratnani"
  },
  "iraaday": {
   "ytId": "Qwm6BSGrOq0"
  },
  "samjho-na": {
+  "ytId": "MhXCj8E9CZU",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/38/c5/4c38c59d-dcd9-3037-31e2-f7af48e0b347/mzaf_1162626078386007693.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/46/2f/a6462f6a-34ff-5a02-698a-92c9f000332a/cover.jpg/400x400bb.jpg",
-  "artist": "Aditya Rikhari",
-  "ytId": "MhXCj8E9CZU"
+  "artist": "Aditya Rikhari"
  },
  "good-material": {
   "year": 2023,
