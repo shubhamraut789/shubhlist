@@ -138,12 +138,12 @@ window.ENRICH = {
    },
    {
     "n": "Amazon Prime Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
     "t": "sub"
    },
    {
     "n": "Amazon Prime Video with Ads",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
     "t": "sub"
    },
    {
@@ -153,7 +153,7 @@ window.ENRICH = {
    },
    {
     "n": "Amazon Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.002e9637-838c-46be-ab16-e3afdcb578fe",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64b848e1-a914-4d47-bb21-5f4ec8ded4f4",
     "t": "rent"
    },
    {
@@ -214,6 +214,7 @@ window.ENRICH = {
  "black-swan": {
   "year": 2010,
   "poster": "https://images.justwatch.com/poster/306878259/s592/black-swan.jpg",
+  "watch": "https://www.justwatch.com/in/movie/black-swan",
   "platforms": [
    {
     "n": "Plex",
@@ -221,8 +222,7 @@ window.ENRICH = {
     "t": "free"
    }
   ],
-  "platform": "Free on Plex",
-  "watch": "https://watch.plex.tv/movie/black-swan-2010?catalog=1&utm_content=5d77687d33f255001e857fdb&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1"
+  "platform": "Free on Plex"
  },
  "inception": {
   "year": 2010,
@@ -387,11 +387,6 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/177649280/s592/the-dilemma.jpg",
   "platforms": [
    {
-    "n": "Netflix",
-    "u": "https://www.netflix.com/title/70151294",
-    "t": "sub"
-   },
-   {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/the-dilemma/1971000568",
     "t": "sub"
@@ -407,8 +402,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "Netflix",
-  "watch": "https://www.netflix.com/title/70151294"
+  "platform": "JioHotstar",
+  "watch": "https://www.hotstar.com/in/movies/the-dilemma/1971000568"
  },
  "21-jump-street": {
   "year": 2012,
@@ -436,7 +431,7 @@ window.ENRICH = {
    },
    {
     "n": "Apple TV Store",
-    "u": "https://tv.apple.com/in/movie/21-jump-street/umc.cmc.1kwtz2rjg0q1f5cyssmb3vyt9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1083225574",
+    "u": "https://tv.apple.com/in/movie/21-jump-street/umc.cmc.1kwtz2rjg0q1f5cyssmb3vyt9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A543013305",
     "t": "rent"
    }
   ],
@@ -805,11 +800,6 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/306958462/s592/forgetting-sarah-marshall.jpg",
   "platforms": [
    {
-    "n": "JioHotstar",
-    "u": "https://www.hotstar.com/in/movies/forgetting-sarah-marshall/1971000565",
-    "t": "sub"
-   },
-   {
     "n": "Amazon Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82a9f740-9964-d5e9-d5f4-1c6b756645f9",
     "t": "rent"
@@ -820,8 +810,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/movies/forgetting-sarah-marshall/1971000565"
+  "platform": "Rent/Buy on Amazon Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.82a9f740-9964-d5e9-d5f4-1c6b756645f9"
  },
  "10-things-i-hate-about-you": {
   "year": 1999,
@@ -1280,12 +1270,12 @@ window.ENRICH = {
   "platforms": [
    {
     "n": "Amazon Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a617c4bc-0267-4962-930f-a7984c7d3083",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53869d95-56d0-49ff-87eb-73f5ea25488e",
     "t": "rent"
    }
   ],
   "platform": "Rent/Buy on Amazon Video",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a617c4bc-0267-4962-930f-a7984c7d3083"
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.53869d95-56d0-49ff-87eb-73f5ea25488e"
  },
  "the-green-mile": {
   "year": 1999,
@@ -1860,18 +1850,13 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/26738125/s592/prison-break.jpg",
   "platforms": [
    {
-    "n": "JioHotstar",
-    "u": "https://www.hotstar.com/in/1770001415",
-    "t": "sub"
-   },
-   {
     "n": "VI movies and tv",
     "u": "https://moviesandtv.myvi.in/tvshow/play/hs-1770001415",
     "t": "sub"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/1770001415",
+  "platform": "VI movies and tv",
+  "watch": "https://moviesandtv.myvi.in/tvshow/play/hs-1770001415",
   "overview": "Lincoln Burrows is currently on death row and scheduled to die in a few months for an assassination his younger brother Michael is convinced he did not commit. With no other options and time winding down, Michael takes drastic measures to get himself incarcerated alongside his brother in Fox River State Penitentiary. Once he's inside, Michael - a structural engineer with the blueprints for the prison - begins to execute an elaborate plan to break Lincoln out and prove him innocent. When Michael arrives at Fox River State Penitentiary, he meets the prison denizens who will, unknowingly, help in his escape plans - his cellmate, the lovelorn Sucre; beautiful prison doctor Dr. Sara Tancredi, who happens to be the governor's daughter; former mob boss John Abruzzi; and Warden Henry Pope. Meanwhile, outside the prison walls, the brothers' childhood friend and Lincoln's lost love, attorney Veronica Donovan, works within the law to free them; Lincoln's teenage son LJ may be going down a path similar to his convicted father's; and Secret Service Agent Paul Kellerman's investigation into Lincoln's case proves that there may be a national conspiracy."
  },
  "spartacus": {
@@ -1880,12 +1865,12 @@ window.ENRICH = {
   "platforms": [
    {
     "n": "Amazon Prime Video",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.465751b5-bf4c-42c3-ac47-de5a8b25550d",
     "t": "sub"
    },
    {
     "n": "Amazon Prime Video with Ads",
-    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.465751b5-bf4c-42c3-ac47-de5a8b25550d",
     "t": "sub"
    },
    {
@@ -1905,7 +1890,7 @@ window.ENRICH = {
    }
   ],
   "platform": "Amazon Prime Video",
-  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1d42e46b-68d4-47c8-9c8c-f703018bf8d4",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.465751b5-bf4c-42c3-ac47-de5a8b25550d",
   "overview": "Betrayed by his country. Beaten into slavery. Reborn as a warrior. Spartacus is a graphic and visceral account of Rome's most famous gladiator. When he is separated from the love of his life, Spartacus is forced into the gruesome and bloodthirsty arena, where a grisly death is primetime entertainment. Spartacus must fight for survival, befriend his enemies and play politics in this new world of corruption, violence, sex and fame. He will be seduced by power and tormented by vengeance. But his passion will give him the strength to prevail over every obstacle, in this modern and uninhibited tale of death, honour and endurance."
  },
  "black-sails": {
@@ -2297,7 +2282,7 @@ window.ENRICH = {
   "artist": "Anuv Jain & AP Dhillon"
  },
  "tere-jel": {
-  "ytId": "u8spu4kpDe8",
+  "ytId": "hnZzYtetbvk",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/cf/aa/5ecfaa1a-4c01-518d-8e58-75859d8064f1/mzaf_14546836173082369199.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/a3/24/60a324ec-f9b9-1ac3-6f7b-cd9825934ec3/195542662271.jpg/400x400bb.jpg",
   "artist": "Talwiinder & 30KEY!"
@@ -2315,13 +2300,13 @@ window.ENRICH = {
   "artist": "ARJN, KDS, FIFTY4 & RONN"
  },
  "banjaare": {
-  "ytId": "oafxkMv4xnc",
+  "ytId": "u5e4nsM-ql8",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/400x400bb.jpg",
   "artist": "Banjaare"
  },
  "merxi-5-7": {
-  "ytId": "x9RC77Oc-0Q"
+  "ytId": "J9UqTgXi-34"
  },
  "mahol-wavy": {
   "ytId": "XTp5jaRU3Ws"
@@ -2360,7 +2345,7 @@ window.ENRICH = {
   "ytId": "Qwm6BSGrOq0"
  },
  "samjho-na": {
-  "ytId": "MhXCj8E9CZU",
+  "ytId": "wy_tG9D6mrs",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/38/c5/4c38c59d-dcd9-3037-31e2-f7af48e0b347/mzaf_1162626078386007693.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/46/2f/a6462f6a-34ff-5a02-698a-92c9f000332a/cover.jpg/400x400bb.jpg",
   "artist": "Aditya Rikhari"
