@@ -188,23 +188,38 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/104348983/s592/get-out.jpg",
   "platforms": [
    {
+    "n": "Amazon Prime Video",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969",
+    "t": "sub"
+   },
+   {
+    "n": "Amazon Prime Video with Ads",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969",
+    "t": "sub"
+   },
+   {
+    "n": "MUBI Amazon Channel",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969",
+    "t": "sub"
+   },
+   {
     "n": "JioHotstar",
     "u": "https://www.hotstar.com/in/movies/get-out/1971183762",
+    "t": "sub"
+   },
+   {
+    "n": "MUBI",
+    "u": "https://mubi.com/films/get-out",
     "t": "sub"
    },
    {
     "n": "Amazon Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969",
     "t": "rent"
-   },
-   {
-    "n": "Zee5",
-    "u": "https://www.zee5.com/movies/details/get-out/0-0-1z5469109",
-    "t": "rent"
    }
   ],
-  "platform": "JioHotstar",
-  "watch": "https://www.hotstar.com/in/movies/get-out/1971183762"
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34ad9d89-2a6b-11a1-c5c3-27569d5ee969"
  },
  "sorry-to-bother-you": {
   "year": 2018,
@@ -356,18 +371,13 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/192564745/s592/life-as-we-know-it.jpg",
   "platforms": [
    {
-    "n": "Netflix",
-    "u": "https://www.netflix.com/title/70131764",
-    "t": "sub"
-   },
-   {
     "n": "Amazon Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80a9f66c-4594-e36b-1264-e096f4a5e1ef",
     "t": "rent"
    }
   ],
-  "platform": "Netflix",
-  "watch": "https://www.netflix.com/title/70131764"
+  "platform": "Rent/Buy on Amazon Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80a9f66c-4594-e36b-1264-e096f4a5e1ef"
  },
  "the-break-up": {
   "year": 2006,
@@ -431,7 +441,7 @@ window.ENRICH = {
    },
    {
     "n": "Apple TV Store",
-    "u": "https://tv.apple.com/in/movie/21-jump-street/umc.cmc.1kwtz2rjg0q1f5cyssmb3vyt9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A543013305",
+    "u": "https://tv.apple.com/in/movie/21-jump-street/umc.cmc.1kwtz2rjg0q1f5cyssmb3vyt9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1083225574",
     "t": "rent"
    }
   ],
@@ -647,11 +657,6 @@ window.ENRICH = {
   "poster": "https://images.justwatch.com/poster/9570060/s592/friends-with-benefits.jpg",
   "platforms": [
    {
-    "n": "Netflix",
-    "u": "https://www.netflix.com/title/70167075",
-    "t": "sub"
-   },
-   {
     "n": "Amazon Prime Video",
     "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34a9f65d-343c-e299-a877-329bec4fe1d6",
     "t": "sub"
@@ -677,8 +682,8 @@ window.ENRICH = {
     "t": "rent"
    }
   ],
-  "platform": "Netflix",
-  "watch": "https://www.netflix.com/title/70167075"
+  "platform": "Amazon Prime Video",
+  "watch": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.34a9f65d-343c-e299-a877-329bec4fe1d6"
  },
  "the-proposal": {
   "year": 2009,
@@ -1887,6 +1892,11 @@ window.ENRICH = {
     "n": "Lionsgate Play",
     "u": "https://lionsgateplay.com/en/series/spartacus/163473448046",
     "t": "sub"
+   },
+   {
+    "n": "Movie Sphere+",
+    "u": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.465751b5-bf4c-42c3-ac47-de5a8b25550d",
+    "t": "sub"
    }
   ],
   "platform": "Amazon Prime Video",
@@ -2219,8 +2229,9 @@ window.ENRICH = {
   "overview": "Based on the DC Comic graphic novel, Watchmen is an alternative history series following a group of costumed crimefighters investigating the murder of one of their own."
  },
  "the-haunting-of-hill-house": {
-  "year": 2018,
-  "poster": "https://images.justwatch.com/poster/82936641/s592/the-haunting-of-hill-house.jpg",
+  "poster": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246083.jpg",
+  "year": "2018",
+  "overview": "The Haunting of Hill House is a modern reimagining of Shirley Jackson's classic 1959 novel. Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it.",
   "platforms": [
    {
     "n": "Netflix",
@@ -2229,8 +2240,7 @@ window.ENRICH = {
    }
   ],
   "platform": "Netflix",
-  "watch": "https://www.netflix.com/title/80189221",
-  "overview": "The Haunting of Hill House is a modern reimagining of Shirley Jackson's classic 1959 novel. Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it."
+  "watch": "https://www.netflix.com/title/80189221"
  },
  "black-bird": {
   "year": 2022,
@@ -2252,13 +2262,13 @@ window.ENRICH = {
   "overview": "Inspired by actual events, when high school football hero, decorated policeman's son and convicted drug dealer Jimmy Keene is sentenced to 10 years in a minimum security prison, he is given the choice of a lifetime — enter a maximum-security prison for the criminally insane and befriend suspected serial killer Larry Hall, or stay where he is and serve his full sentence with no possibility of parole. Keene quickly realizes his only way out is to elicit a confession and find out where the bodies of several young girls are buried before Hall's appeal goes through. But is this suspected killer telling the truth? Or is it just another tale from a serial liar? "
  },
  "udariyaan": {
-  "ytId": "9udS0mpi1L4",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b8/a5/52b8a52d-2042-5bd7-2a27-766ab2fad372/mzaf_17538924894332378747.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/9d/6e/ea9d6e68-e4c0-bd25-b9a1-d75e370eda0a/SOS_FullAlbum_Inlay_2.jpg/400x400bb.jpg",
-  "artist": "Satinder Sartaaj"
+  "artist": "Satinder Sartaaj",
+  "ytId": "9udS0mpi1L4"
  },
  "dil-ka-aalam-kho-baithe-hain": {
-  "ytId": "e7tadqOff2Y",
+  "ytId": "42pnRh-ZIrQ",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/84/d5/de84d517-ca82-fcc6-528e-2397c866d31c/mzaf_15371366101597876011.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/d1/2e/81d12e71-c993-272a-d559-5a1411f8d8ed/23UM1IM11036.rgb.jpg/400x400bb.jpg",
   "artist": "Anuv Jain"
@@ -2276,13 +2286,13 @@ window.ENRICH = {
   "artist": "AP Dhillon & Shinda Kahlon"
  },
  "afsos": {
-  "ytId": "2FhgKp_lfJQ",
+  "ytId": "7kYwJKZ8RTE",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/4f/7f/e84f7f1b-ef80-f7d3-1991-edd018c088d1/mzaf_9818862227157686558.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/a8/87/90a88741-3e5c-4dd9-3d90-01cd3e602418/25UMGIM06397.rgb.jpg/400x400bb.jpg",
   "artist": "Anuv Jain & AP Dhillon"
  },
  "tere-jel": {
-  "ytId": "hnZzYtetbvk",
+  "ytId": "LaRB3zWFtBE",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/cf/aa/5ecfaa1a-4c01-518d-8e58-75859d8064f1/mzaf_14546836173082369199.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/a3/24/60a324ec-f9b9-1ac3-6f7b-cd9825934ec3/195542662271.jpg/400x400bb.jpg",
   "artist": "Talwiinder & 30KEY!"
@@ -2294,34 +2304,34 @@ window.ENRICH = {
   "artist": "Talwiinder & Vision"
  },
  "kalyani": {
-  "ytId": "giA1Y3VB3CM",
-  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/83/71/61837120-a931-4266-5811-96c8d4a9448f/mzaf_1035557517818159683.plus.aac.p.m4a",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/44/28/fd4428aa-47fa-1dc1-83d6-f416731bc327/25UM1IM78684.rgb.jpg/400x400bb.jpg",
-  "artist": "ARJN, KDS, FIFTY4 & RONN"
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/17/15/7c1715aa-5d66-3c35-98b9-0db43c64ac8b/mzaf_11793396216235174547.plus.aac.p.m4a",
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a5/5ff8a59a-5b12-b177-9fe0-295345e93765/26UMGIM78044.rgb.jpg/400x400bb.jpg",
+  "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
+  "ytId": "P6Yk2MiFJ3U"
  },
  "banjaare": {
-  "ytId": "u5e4nsM-ql8",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bd/01/3cbd01ad-1bbd-14b5-fb72-1d61c101d49d/821530642238.jpg/400x400bb.jpg",
-  "artist": "Banjaare"
+  "artist": "Banjaare",
+  "ytId": "94zgvrCwL-k"
  },
  "merxi-5-7": {
-  "ytId": "J9UqTgXi-34"
+  "ytId": "SM9aFqlZbwA"
  },
  "mahol-wavy": {
   "ytId": "XTp5jaRU3Ws"
  },
  "kaamlee": {
-  "ytId": "9hMC7NA0yMw",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/bd/52/9dbd528d-183d-1b35-1530-1b4f2fd4e360/mzaf_585820791100605787.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/40/9a/40409a87-84b9-a6fa-f2bf-e96428b47b9f/859773195877_cover.jpg/400x400bb.jpg",
-  "artist": "Sarrb & Starboy X"
+  "artist": "Sarrb & Starboy X",
+  "ytId": "9hMC7NA0yMw"
  },
  "pal-pal": {
-  "ytId": "AbkEmIgJMcU",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/a3/ee/2fa3ee0a-f31c-9ea6-b01d-2dd91b96da26/mzaf_7182815672134163700.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/36/89/49368994-d2cd-ee03-9a0d-8822f90d9466/25UM2IM06507.rgb.jpg/400x400bb.jpg",
-  "artist": "Talwiinder"
+  "artist": "Talwiinder",
+  "ytId": "Glvn2QxPwn0"
  },
  "misunderstood": {
   "ytId": "aQ-SKIBNlAg",
@@ -2330,13 +2340,13 @@ window.ENRICH = {
   "artist": "Tegi Pannu & SOE"
  },
  "nadanniyan": {
-  "ytId": "HeBJMzrM7hU",
+  "ytId": "N_ttnwv1eaE",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/9d/31/6b9d3150-543e-1c60-3cc0-11fdda956a4c/mzaf_13605638420149930607.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/29/f1/b829f155-0534-0808-8a6d-f168f9df3d4a/24UMGIM56452.rgb.jpg/400x400bb.jpg",
   "artist": "Akshath"
  },
  "kashish": {
-  "ytId": "1H8IW7Wt3g8",
+  "ytId": "swc0ZTqyQ6E",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/16/09/d316095c-7cbd-5ee0-24e8-eb61f2b903ea/mzaf_1816565587953167234.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/72/e9/7a72e980-dae9-6a47-a405-8dffa468c659/5063483885767.jpg/400x400bb.jpg",
   "artist": "Ashish Bhatia, Omkar Singh & Kashish Ratnani"
@@ -2345,10 +2355,10 @@ window.ENRICH = {
   "ytId": "Qwm6BSGrOq0"
  },
  "samjho-na": {
-  "ytId": "wy_tG9D6mrs",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/38/c5/4c38c59d-dcd9-3037-31e2-f7af48e0b347/mzaf_1162626078386007693.plus.aac.p.m4a",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/46/2f/a6462f6a-34ff-5a02-698a-92c9f000332a/cover.jpg/400x400bb.jpg",
-  "artist": "Aditya Rikhari"
+  "artist": "Aditya Rikhari",
+  "ytId": "MhXCj8E9CZU"
  },
  "good-material": {
   "year": 2023,
